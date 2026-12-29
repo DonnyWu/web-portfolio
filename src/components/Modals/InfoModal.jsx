@@ -1,7 +1,7 @@
 import React from 'react';
 import '../../Modal.css';
 
-const InfoModal = ({ open, onClose, image, title, caption, square, frameBg, children }) => {
+const InfoModal = ({ open, onClose, image, title, caption, square, frameBg, video, poster, children }) => {
   if (!open) return null;
   return (
     <div onClick={onClose} className='overlay'>
@@ -9,11 +9,23 @@ const InfoModal = ({ open, onClose, image, title, caption, square, frameBg, chil
         onClick={(e) => {
           e.stopPropagation();
         }}
-        className='modalContainer'
+        className={video ? 'modalContainer withVideo' : 'modalContainer'}
       >
         {/* Experince logo */}
         <div className="polaroidWrap">
-          {image ? (
+          {video ? (
+            // Browsers only allow autoplay when muted; the controls turn sound on.
+            <video
+              className='modalVideo'
+              src={video}
+              poster={poster}
+              aria-label={`${title} trailer`}
+              controls
+              autoPlay
+              muted
+              playsInline
+            />
+          ) : image ? (
             <img
               className={square ? 'companyImg square' : 'companyImg'}
               style={frameBg ? { background: frameBg } : undefined}

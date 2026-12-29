@@ -192,6 +192,41 @@
   font-weight: 600;
 }
 
+/* video modal: the player sits full width on top, details underneath */
+.modalContainer.withVideo {
+  flex-direction: column;
+  max-width: 960px;
+}
+
+.withVideo .polaroidWrap {
+  flex: 0 0 auto;
+  width: 100%;
+}
+
+/* a tilting frame would move the player controls under the cursor */
+.withVideo .polaroidWrap,
+.withVideo .polaroidWrap:hover {
+  transform: none;
+}
+
+.withVideo .modalRight {
+  width: 100%;
+}
+
+.modalVideo {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 6px;
+  display: block;
+  background: #0b0f1a;
+}
+
+.modalLink {
+  color: #24305e;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 @media screen and (max-width: 600px) {
   .modalContainer {
     flex-direction: column;

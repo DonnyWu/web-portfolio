@@ -1,5 +1,8 @@
 import React, { useState } from "react";
 import InfoModal from "./Modals/InfoModal";
+import JobSeekerCover from "../projects/jobseeker-cover.jpg";
+import JobSeekerPoster from "../projects/jobseeker-poster.jpg";
+import JobSeekerTrailer from "../projects/jobseeker-trailer.mp4";
 
 const Project = () => {
   const [openModal0, setOpenModal0] = useState(false);
@@ -23,21 +26,33 @@ const Project = () => {
 
         <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
 
-          <div className="shadow-lg shadow-[#040c16] group container rounded-md flex justify-center items-center mx-auto content-div bg-white/5">
+          <div
+            style={{ backgroundImage: `url(${JobSeekerCover})` }}
+            className="shadow-lg shadow-[#040c16] group container rounded-md flex justify-center items-center mx-auto content-div"
+          >
             <div>
               <InfoModal
                 open={openModal0}
                 onClose={() => setOpenModal0(false)}
-                title="Coming Soon"
-                caption="Coming Soon"
+                video={JobSeekerTrailer}
+                poster={JobSeekerPoster}
+                title="JobSeeker"
+                caption="Official trailer, 2026"
               >
-                <p>{'•'}Coming Soon</p>
+                <p>{'•'}Built a full job hunt app in Python and Streamlit: it searches five job boards at once, merges duplicate postings and ranks every job against your résumé</p>
+                <p>{'•'}Designed a 0–100 match score from an LLM's structured output, weighted across keywords, seniority, title and education, and capped when a hard requirement is missed</p>
+                <p>{'•'}Defended the AI pipeline against prompt injection: postings with hidden instructions for AI are flagged, and scraped text is always treated as untrusted data</p>
+                <p>{'•'}Kept scoring reliable on a free API tier by pacing requests to the rate limit, retrying failures and caching every score</p>
+                <p>{'•'}Added résumé parsing, tailored application answers and an application tracker, with data stored in a local SQLite database and 489 automated tests</p>
+                <p>
+                  <a className="modalLink" href="https://github.com/DonnyWu/JobSeeker" target="_blank" rel="noreferrer">View the code on GitHub</a>
+                </p>
               </InfoModal>
-              <div className="flex flex-col items-center">
+              <div className="opacity-0 group-hover:opacity-100 focus-within:opacity-100 flex flex-col items-center">
                 <span className="text-2xl font-bold text-white tracking-wider text-center">
-                  Coming Soon
+                  JobSeeker
                 </span>
-                <div className="opacity-0 group-hover:opacity-100">
+                <div>
                   <button onClick={() => setOpenModal0(true)} className="text-center rounded-lg px-4 py-3 m-2 bg-white text-gray-700 font-bold text-lg content-center">Description</button>
                 </div>
               </div>
