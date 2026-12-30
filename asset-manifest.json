@@ -1,12 +1,15 @@
 {
   "files": {
     "main.css": "/web-portfolio/static/css/main.b863d440.css",
-    "main.js": "/web-portfolio/static/js/main.07ef6627.js",
+    "main.js": "/web-portfolio/static/js/main.ffb919b4.js",
     "static/js/787.28cb0dcd.chunk.js": "/web-portfolio/static/js/787.28cb0dcd.chunk.js",
+    "static/media/stockseeker-trailer.mp4": "/web-portfolio/static/media/stockseeker-trailer.1ce7dece56f6523d881c.mp4",
     "static/media/jobseeker-trailer.mp4": "/web-portfolio/static/media/jobseeker-trailer.3546d46304927782e466.mp4",
     "static/media/mitsubishi-board.jpeg": "/web-portfolio/static/media/mitsubishi-board.b48c03d7e8f6a6c7d79c.jpeg",
     "static/media/Allscripts-Platform-team.jpg": "/web-portfolio/static/media/Allscripts-Platform-team.b9e59cf3a8ad87ee53b5.jpg",
     "static/media/serendie-office.jpg": "/web-portfolio/static/media/serendie-office.6ef6221143888fd80423.jpg",
+    "static/media/stockseeker-poster.jpg": "/web-portfolio/static/media/stockseeker-poster.e60a539a51fe89cd6f95.jpg",
+    "static/media/stockseeker-cover.jpg": "/web-portfolio/static/media/stockseeker-cover.21ce981066f23e59f0e9.jpg",
     "static/media/Donnies_Resume_July_2026.pdf": "/web-portfolio/static/media/Donnies_Resume_July_2026.d7e0cee28c2781130c02.pdf",
     "static/media/jobseeker-cover.jpg": "/web-portfolio/static/media/jobseeker-cover.47fc9313402538ef1cd4.jpg",
     "static/media/Logo_C_sharp.svg.png": "/web-portfolio/static/media/Logo_C_sharp.svg.766c48210078f0dd2fa1.png",
@@ -22,11 +25,11 @@
     "static/media/github-copilot-icon.webp": "/web-portfolio/static/media/github-copilot-icon.683095d383cc449d8ea6.webp",
     "index.html": "/web-portfolio/index.html",
     "main.b863d440.css.map": "/web-portfolio/static/css/main.b863d440.css.map",
-    "main.07ef6627.js.map": "/web-portfolio/static/js/main.07ef6627.js.map",
+    "main.ffb919b4.js.map": "/web-portfolio/static/js/main.ffb919b4.js.map",
     "787.28cb0dcd.chunk.js.map": "/web-portfolio/static/js/787.28cb0dcd.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.b863d440.css",
-    "static/js/main.07ef6627.js"
+    "static/js/main.ffb919b4.js"
   ]
 }
